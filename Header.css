@@ -1,0 +1,18 @@
+.header a{
+    margin:20px;
+    color:rgb(250, 248, 248) ;
+    text-decoration: none;
+}
+.header{
+    background-color: orange ;
+    color:rgb(252, 245, 245)52, 245, 245);
+    padding-top:20px;
+    padding-bottom:20px;
+}
+.header img{
+    height:50px;
+    width:55px;
+}
+.header a {
+    color:white;
+}
